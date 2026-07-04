@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HMDA Explorer Support</title>
+    <meta name="description" content="Support information for HMDA Explorer.">
+    <link rel="stylesheet" href="../assets/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../"><span class="mark" aria-hidden="true"></span><span>HMDA Explorer</span></a>
+      <nav aria-label="Site navigation">
+        <a href="./">Support</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </header>
+
+    <main>
+      <article class="content-card">
+        <h1>Support</h1>
+        <p>For help with HMDA Explorer, questions about app behavior, or bug reports, contact <a href="mailto:mikelord68@gmail.com">mikelord68@gmail.com</a>.</p>
+
+        <h2>What To Include</h2>
+        <p>When reporting an issue, please include:</p>
+        <ul>
+          <li>Your device model.</li>
+          <li>Your operating system version.</li>
+          <li>Filing year selected.</li>
+          <li>Lender name or LEI.</li>
+          <li>What you were doing when the issue occurred.</li>
+          <li>Whether the issue involved public API data or a local LAR .csv import.</li>
+          <li>Whether the issue happened once or repeats.</li>
+        </ul>
+
+        <h2>FAQ</h2>
+        <h3>What is HMDA?</h3>
+        <p>HMDA stands for the Home Mortgage Disclosure Act. Covered financial institutions report mortgage application and loan activity under HMDA. HMDA Explorer summarizes public HMDA records to make lender activity easier to review.</p>
+
+        <h3>Is HMDA Explorer affiliated with the CFPB, FFIEC, or any government agency?</h3>
+        <p>No. HMDA Explorer is not affiliated with, endorsed by, or sponsored by the CFPB, FFIEC, or any government agency.</p>
+
+        <h3>Why do some lenders take several minutes to load?</h3>
+        <p>Large national lenders can have very large public LAR files. HMDA Explorer downloads, streams, and summarizes those records on device. Smaller lenders usually load faster.</p>
+
+        <h3>Why is a filing year unavailable?</h3>
+        <p>The app can show filing years before the complete public records are available. If public LAR records are not ready for a selected year, the app will show a friendly message and suggest importing a local LAR .csv file if you have one.</p>
+
+        <h3>What does Import local LAR .csv do?</h3>
+        <p>Use Import local LAR .csv when the previous year's HMDA records are not yet available via API. A header row in the .csv file is required. Imported LAR files are summarized on device.</p>
+
+        <h3>Are imported files uploaded?</h3>
+        <p>No. Imported LAR files are read and summarized on device. HMDA Explorer does not upload imported LAR files to a private server.</p>
+
+        <h3>How do I compare lenders?</h3>
+        <p>Save lenders from the Explore screen, then open Tools and choose Compare lenders. Comparisons use lenders from the same filing year so the metrics stay meaningful.</p>
+
+        <h3>How do I cancel the subscription?</h3>
+        <p>Subscriptions are managed by Apple. Open the App Store or iOS Settings, go to your Apple Account subscriptions, and manage or cancel HMDA Explorer there.</p>
+
+        <h3>Is this legal or compliance advice?</h3>
+        <p>No. HMDA Explorer is an analysis and reporting aid. It is not legal, compliance, underwriting, or financial advice.</p>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>(c) 2026 Michael Lord-Imaizumi</p>
+    </footer>
+  </body>
+</html>
